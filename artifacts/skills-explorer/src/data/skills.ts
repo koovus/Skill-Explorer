@@ -23,11 +23,12 @@ export interface Skill {
 
 export const SKILLS: Skill[] = [
   // AI
-  { id: "ai-openai", name: "AI (OpenAI)", description: "Add GPT-powered chat, summaries, or smart suggestions to your app — no API key needed.", category: "AI", isFeatured: true, isCore: true },
-  { id: "ai-anthropic", name: "AI (Anthropic Claude)", description: "Tap into Claude for nuanced reasoning, long-context analysis, and safe AI interactions.", category: "AI", isCore: true },
-  { id: "ai-gemini", name: "AI (Gemini)", description: "Use Google's Gemini models for multimodal AI — images, text, and more.", category: "AI", isCore: true },
-  { id: "ai-openrouter", name: "AI (OpenRouter)", description: "Route to dozens of AI models via a single unified interface for cost-efficient AI.", category: "AI", isCore: true },
+  { id: "ai-integrations-openai", name: "AI (OpenAI)", description: "Add GPT-powered chat, summaries, or smart suggestions to your app — no API key needed.", category: "AI", isFeatured: true, isCore: true },
+  { id: "ai-integrations-anthropic", name: "AI (Anthropic Claude)", description: "Tap into Claude for nuanced reasoning, long-context analysis, and safe AI interactions.", category: "AI", isCore: true },
+  { id: "ai-integrations-gemini", name: "AI (Gemini)", description: "Use Google's Gemini models for multimodal AI — images, text, and more.", category: "AI", isCore: true },
+  { id: "ai-integrations-openrouter", name: "AI (OpenRouter)", description: "Route to dozens of AI models via a single unified interface for cost-efficient AI.", category: "AI", isCore: true },
   { id: "deep-research", name: "Deep Research", description: "Give your agent the power to do multi-step web research and synthesize findings.", category: "AI" },
+  { id: "replit-docs", name: "Replit Docs", description: "Search Replit's documentation for platform features, pricing, deployments, and capabilities.", category: "DevTools", isCore: true },
 
   // Auth
   { id: "clerk-auth", name: "Clerk Auth", description: "Add beautiful, secure login pages (Google, email, magic link) to your app in minutes.", category: "Auth", isFeatured: true, isCore: true },

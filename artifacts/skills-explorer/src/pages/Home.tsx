@@ -24,7 +24,7 @@ const SPOTLIGHT_SKILLS = [
     category: "Payments" as const,
   },
   {
-    id: "ai-openai",
+    id: "ai-integrations-openai",
     name: "AI (OpenAI)",
     icon: Brain,
     color: "from-purple-500 to-violet-600",
