@@ -142,7 +142,8 @@ export function Directory() {
                       <MessageSquare className="w-3.5 h-3.5 text-primary flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-foreground leading-relaxed">
                         <span className="font-semibold text-primary">Try it: </span>
-                        <span className="text-muted-foreground">{skill.tryIt}</span>
+                        <span className="font-semibold text-foreground">{skill.name} </span>
+                        <span className="text-muted-foreground">— {skill.tryIt}</span>
                       </p>
                     </div>
                   </div>
