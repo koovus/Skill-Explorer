@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Skills Explorer"
+version = "1.0.0"
+id = "artifacts/skills-explorer"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18227
+
+[services.development]
+run = "pnpm --filter @workspace/skills-explorer run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/skills-explorer", "run", "build" ]
+publicDir = "artifacts/skills-explorer/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18227"
+BASE_PATH = "/"
