@@ -33,7 +33,7 @@ See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and pa
 A web app that helps non-technical Replit users (vibecoders) understand and use Replit Skills. Four pages:
 
 - **Home** — Hero, "what are Skills?" explainer, 5-Skill spotlight, stats, GOODMORNING teaser
-- **Directory** (`/directory`) — Searchable, filterable grid of all 82+ Skills with category tags
+- **Directory** (`/directory`) — Searchable, filterable grid of all 83+ Skills with category tags
 - **How to Use** (`/how-to`) — Step-by-step plain-language guide with example conversation, power tips, FAQ
 - **GOODMORNING** (`/goodmorning`) — The concept Skill: bundles Security Scan, Environment Secrets, Database Health, Validation, and Deployment Readiness into one project-start ritual
 
