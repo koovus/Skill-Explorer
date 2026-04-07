@@ -136,8 +136,13 @@ export function Directory() {
                     {skill.description}
                   </p>
 
+                  {/* Built into Replit label */}
+                  {skill.isCore && (
+                    <p className="mt-3 text-xs font-medium text-primary/70">Built into Replit</p>
+                  )}
+
                   {/* Try it prompt */}
-                  <div className="mt-4 pt-4 border-t border-border">
+                  <div className="mt-3 pt-3 border-t border-border">
                     <div className="flex items-start gap-2">
                       <MessageSquare className="w-3.5 h-3.5 text-primary flex-shrink-0 mt-0.5" />
                       <p className="text-xs text-foreground leading-relaxed">
